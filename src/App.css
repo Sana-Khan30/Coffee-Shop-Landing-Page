@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --whatsapp-green: #25D366;
+  --whatsapp-light: #dcf8c6;
+  --whatsapp-dark: #075e54;
+  --whatsapp-white: #ffffff;
+  --whatsapp-gray: #f0f0f0;
+  --whatsapp-dark-gray: #333333;
+}
+
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  color: var(--whatsapp-dark-gray);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  color: var(--whatsapp-dark);
+}
+
+.btn {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.search {
+  border-radius: 30px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--coffee-brown);
+}
+
+.heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+  font-weight: 700;
+  color: var(--coffee-brown);
+}
+
+.subHead {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.5px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.text {
+  font-weight: 400;
+  color: var(--coffee-dark);
+}
+
+.cups {
+  /* width: clamp(300px, 50vw, 700px); */
+  height: 400px;
+  width: 300px;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2.5rem;
+  }
+  .subHead {
+    font-size: 2rem;
+  }
+}
